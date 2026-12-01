@@ -18,11 +18,13 @@ jinja2 = "^3.1.6"
 # Security constraints
 starlette = ">=0.49.1" # CVE-2025-62727
 mcp = ">=1.23.0" # CVE-2025-66416
-urllib3 = ">=2.6.3" # CVE-2025-66418, CVE-2025-66471, CVE-2026-21441
+urllib3 = ">=2.8.0" # CVE-2025-66418, CVE-2025-66471, CVE-2026-21441, CVE-2026-97687, CVE-2026-97689
 pyasn1 = ">=0.6.3,<1" # CVE-2026-23490, CVE-2026-30922
 pyjwt = ">=2.14.0,<3" # CVE-2026-32597, CVE-2026-102268
 python-multipart = ">=0.0.22" # CVE-2026-24486
 aiohttp = ">=3.14.3,<4" # CVE-2026-69244; transitive via the LLM client stack
+authlib = ">=1.9.0,<2" # CVE-2026-96760; transitive via fastmcp-slim (pydantic-ai MCP client)
+certifi = ">=2026.10.18" # GHSA-6q48-6c7w-9gw2 (compromised emSign roots)
 cryptography = ">=50.0.0" # CVE-2026-69247, CVE-2026-69249; transitive via authlib/google-auth/joserfc/pyjwt
 httpx2 = ">=2.12.0" # CVE-2026-84381, CVE-2026-84382; transitive via genai-prices (pydantic-ai)
 httpcore2 = ">=2.10.0" # CVE-2026-84381; pinned exactly by httpx2
